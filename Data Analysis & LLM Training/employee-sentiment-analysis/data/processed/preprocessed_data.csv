@@ -1,0 +1,5 @@
+employee_id,timestamp,message,date,year,month,day,hour,day_of_week,day_name,week_of_year,quarter,year_month,is_weekend,is_business_hours,message_length,word_count,avg_word_length,char_count_no_spaces,sentence_count,exclamation_count,question_count,uppercase_ratio,has_numbers
+E001,2025-11-03,I love the new flexible hours policy — it's made a big difference.,2025-11-03,2025,11,3,0,0,Monday,45,4,2025-11,0,0,66,13,5.076923076923077,54,2,0,0,0.015151515151515152,0
+E002,2025-11-05,Workload is high and management doesn't listen.,2025-11-05,2025,11,5,0,2,Wednesday,45,4,2025-11,0,0,47,7,6.714285714285714,41,2,0,0,0.02127659574468085,0
+E003,2025-12-01,Great team and supportive manager.,2025-12-01,2025,12,1,0,0,Monday,49,4,2025-12,0,0,34,5,6.8,30,2,0,0,0.029411764705882353,0
+E004,2025-12-10,I'm thinking about leaving because there is no career growth.,2025-12-10,2025,12,10,0,2,Wednesday,50,4,2025-12,0,0,61,10,6.1,52,2,0,0,0.01639344262295082,0
